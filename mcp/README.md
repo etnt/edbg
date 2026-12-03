@@ -3,6 +3,9 @@
 An MCP (Model Context Protocol) server that exposes edbg's Erlang function
 tracing capabilities as AI-queryable tools.
 
+For agent instructions, see the [edbg MCP skill](../.agents/skills/edbg-mcp/SKILL.md).
+In Pi, load it with `/skill:edbg-mcp`.
+
 ## Prerequisites
 
 - Python 3.10+
@@ -63,7 +66,7 @@ For SSE transport (e.g. shared access), use:
 And start the server manually:
 
 ```bash
-mcp/venv/bin/python mcp/edbg_mcp_server.py --transport sse --port 9090
+mcp/.venv/bin/python mcp/edbg_mcp_server.py --transport sse --port 9090
 ```
 
 ### 3. Use from Copilot Chat
